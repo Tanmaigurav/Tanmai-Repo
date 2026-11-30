@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information</title>
+</head>
+<body>
+
+    <h1>Student Information Page</h1>
+    <hr>
+
+    <h2>Personal Details</h2>
+
+    <p><b>Student Name:</b> Tanmai Gurav</p>
+    <p><b>Course:</b> BCA</p>
+    <p><b>College Name:</b> Dr. Ganpat Rao Deshmukh Mahavidyalaya</p>
+    <p><b>City:</b> Sangola</p>
+    <p><b>Year:</b> 2026</p>
+
+    <h2>Educational Details</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Course</th>
+            <th>Year</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>BCA</td>
+            <td>2026</td>
+            <td>Completed</td>
+        </tr>
+    </table>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Linux</li>
+        <li>AWS</li>
+        <li>DevOps</li>
+    </ul>
+
+    <h2>Hobbies</h2>
+    <ol>
+        <li>Mehendi</li>
+        <li>Rangoli</li>
+        <li>Learning New Things</li>
+    </ol>
+
+    <h2>Contact Details</h2>
+    <p>Email: student@example.com</p>
+
+</body>
+</html>
+
