@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday</title>
+
+    <style>
+        body {
+            background: linear-gradient( pink, purple);
+            text-align: center;
+            font-family: Arial;
+            color: white;
+            padding-top: 50px;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: yellow;
+            text-shadow: 3px 3px 5px red;
+        }
+
+        p {
+            font-size: 25px;
+        }
+
+        .cake {
+            font-size: 100px;
+        }
+
+        button {
+            background: yellow;
+            color: purple;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: orange;
+        }
+
+        .balloon {
+            font-size: 60px;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from { transform: translateY(0); }
+            to { transform: translateY(-30px); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="balloon">🎈 🎉 🎈 🎊 🎈</div>
+
+    <h1>🎂 Happy Birthday! 🎂</h1>
+
+    <h2>Dear Friend ❤️</h2>
+
+    <p>
+        May your birthday be filled with happiness,
+        love and beautiful memories!
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <p>Wishing you a wonderful year ahead! 💖</p>
+
+    <button onclick="birthdayWish()">
+        Click Here 🎁
+    </button>
+
+    <script>
+        function birthdayWish() {
+            alert("🎉 Happy Birthday! 🎂\nStay Happy and Blessed! ❤️");
+        }
+    </script>
+
+</body>
+</html>
+
